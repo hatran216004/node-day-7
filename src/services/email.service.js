@@ -42,10 +42,10 @@ class EmailService {
     return info;
   }
 
-  async sendPasswordChangeEmail({ user, changedAt }) {
+  async sendPasswordChangeEmail({ user, passwordChangeAt }) {
     const html = await ejs.renderFile(`${this.basePath}change-password.ejs`, {
       email: user.email,
-      changedAt: changedAt.toLocaleString('vi-VN', {
+      changedAt: passwordChangeAt.toLocaleString('vi-VN', {
         hour12: false
       }),
       supportEmail: this.supportEmail,

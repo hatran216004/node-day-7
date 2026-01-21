@@ -44,7 +44,7 @@ class AuthService {
       };
 
       await queueService.push({
-        type: 'sendVerifyEmail',
+        type: 'sendVerificationEmail',
         payload: newUser
       });
 

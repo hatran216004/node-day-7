@@ -36,6 +36,8 @@ const sleep = require('./src/utils/sleep');
 
         console.log(`Job: "${type}" is processed`);
       } catch (error) {
+        console.log({ error });
+
         await queueModel.updateStatus(
           pendingJob.id,
           constants.QUEUE_STATUS.FAILED
