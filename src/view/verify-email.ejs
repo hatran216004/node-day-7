@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xác thực địa chỉ email của bạn</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #f4f6f8;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .wrapper {
+        width: 100%;
+        padding: 40px 0;
+        background-color: #f4f6f8;
+      }
+
+      .container {
+        width: 600px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 32px;
+      }
+
+      h2 {
+        margin-top: 0;
+        color: #111827;
+      }
+
+      p {
+        font-size: 14px;
+        color: #374151;
+        line-height: 1.6;
+      }
+
+      .btn {
+        display: inline-block;
+        margin: 32px auto;
+        padding: 14px 28px;
+        background-color: #2563eb;
+        color: #ffffff !important;
+        text-decoration: none;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      .link {
+        font-size: 12px;
+        color: #2563eb;
+        word-break: break-all;
+      }
+
+      .muted {
+        font-size: 12px;
+        color: #6b7280;
+      }
+
+      .footer {
+        margin-top: 24px;
+        padding-top: 16px;
+        border-top: 1px solid #e5e7eb;
+        font-size: 12px;
+        color: #9ca3af;
+      }
+
+      .footer a {
+        color: #2563eb;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <body>
+      <div class="wrapper">
+        <div class="container">
+          <h2>Xác thực địa chỉ email</h2>
+
+          <p>Xin chào <strong><%= email %></strong>,</p>
+
+          <p>Vui lòng nhấn nút bên dưới để xác thực địa chỉ email của bạn.</p>
+
+          <div style="text-align: center">
+            <a href="<%= verifyLink %>" class="btn"> Xác thực email </a>
+          </div>
+
+          <p class="muted">
+            Liên kết này sẽ hết hạn sau
+            <strong><%= expireTime %> giờ</strong>.
+          </p>
+
+          <p class="muted">
+            Nếu bạn không thực hiện yêu cầu này, vui lòng bỏ qua email.
+          </p>
+
+          <div class="footer">
+            © <%= appName %> ·
+            <a href="mailto:<%= supportEmail %>"><%= supportEmail %></a>
+          </div>
+        </div>
+      </div>
+    </body>
+  </body>
+</html>
